@@ -1,0 +1,25 @@
+# مخرجات الفيديو والصوت والصور المؤقتة
+out/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.ass
+*.png
+*.jpg
+*.jpeg
+
+# إعدادات محلية وأسرار (ممنوع تدخل المستودع)
+.env
+*.key
+*token*
+secrets/
+
+# ملفات النظام
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
